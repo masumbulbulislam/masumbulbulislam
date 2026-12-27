@@ -4,7 +4,7 @@
 
 Available immediately for bounded fixed-scope tasks, 24–72 hour turnarounds, and 10-minute live scoping calls.
 
-[**Live Portfolio & Scope Estimator →**](https://masumbulbulislam.github.io) · [**Start a Project Inquiry →**](https://github.com/masumbulbulislam/masumbulbulislam/issues/new?template=project-inquiry.md)
+[**Live Portfolio & Scope Estimator →**](https://masumbulbulislam.github.io) · [**Start a Project Inquiry →**](https://github.com/masumbulbulislam/masumbulbulislam/issues/new?template=project-inquiry.md) · [**LinkedIn →**](https://www.linkedin.com/in/masumbulbulislam/) · [**Email →**](mailto:masumbulbulislam0@gmail.com)
 
 ---
 
@@ -34,6 +34,6 @@ Available immediately for bounded fixed-scope tasks, 24–72 hour turnarounds, a
 
 - **Fast, fixed-scope execution:** Clear written scope, realistic 24–72h delivery target, and no hidden surprises.
 - **Verified before handover:** Every form, checkout, script, and output file is tested end-to-end with screenshot or walkthrough proof.
-- **Transparent collaboration:** Happy to jump on a 10-minute scoping call or deliver a quick sample first. Supports **UPI, Wise, and PayPal**.
+- **Transparent collaboration:** Happy to jump on a 10-minute scoping call or deliver a quick sample first. Supports **UPI and PayPal**.
 
-<sub>Want to start a task today? [Open a structured project inquiry](https://github.com/masumbulbulislam/masumbulbulislam/issues/new?template=project-inquiry.md).</sub>
+<sub>Want to start a task today? [Open a structured project inquiry](https://github.com/masumbulbulislam/masumbulbulislam/issues/new?template=project-inquiry.md), email [masumbulbulislam0@gmail.com](mailto:masumbulbulislam0@gmail.com), or connect on [LinkedIn](https://www.linkedin.com/in/masumbulbulislam/).</sub>
